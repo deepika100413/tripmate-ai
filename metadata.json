@@ -1,0 +1,6 @@
+{
+  "name": "TripMate AI",
+  "description": "Multi-agent travel planning workspace that transforms natural-language requests into structured flights, hotels, itineraries, and budget plans with persistent thread checkpointing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
