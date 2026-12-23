@@ -6,7 +6,7 @@ TripMate AI transforms natural-language travel requests into complete, budget-aw
 
 ## Live Application
 
-- **Frontend / Shared App URL:** [https://ais-pre-giyi7opz62vevrl4uxzxhx-1045375368919.asia-southeast1.run.app](https://ais-pre-giyi7opz62vevrl4uxzxhx-1045375368919.asia-southeast1.run.app)
+- **Frontend / Shared App URL:https://tripmate-ai-8103.ai.studio/
 
 > Sign in with Google to run multi-agent planning workflows, save trip threads, and continue refining itineraries from PostgreSQL checkpoints.
 
